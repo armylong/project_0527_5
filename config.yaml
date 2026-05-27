@@ -1,0 +1,17 @@
+server:
+  port: 8080
+  mode: debug
+
+database:
+  host: localhost
+  port: 5432
+  user: sales_user
+  password: sales_pass
+  dbname: sales_commitment
+  sslmode: disable
+
+reminder:
+  advance_days: 3
+
+escalation:
+  high_impact_overdue: true

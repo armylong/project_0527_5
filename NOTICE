@@ -1,0 +1,31 @@
+Sales Commitment API
+Copyright 2024 Sales Commitment API Authors
+
+This product includes software developed at 
+The Apache Software Foundation (http://www.apache.org/).
+
+This product includes software developed by third parties:
+
+- Gin Web Framework (https://github.com/gin-gonic/gin)
+  Copyright 2014 Gin Core Team
+  Licensed under the MIT License
+
+- GORM (https://gorm.io/)
+  Copyright 2013-2024 The GORM Authors
+  Licensed under the MIT License
+
+- Viper (https://github.com/spf13/viper)
+  Copyright 2014 Steve Francia
+  Licensed under the MIT License
+
+- PostgreSQL Driver (https://github.com/lib/pq)
+  Copyright 2013 Blake Mizerany
+  Licensed under the MIT License
+
+- UUID (https://github.com/google/uuid)
+  Copyright 2016 Google Inc.
+  Licensed under the BSD 3-Clause License
+
+- Testify (https://github.com/stretchr/testify)
+  Copyright 2012-2020 Mat Ryer, Tyler Bunnell and contributors
+  Licensed under the MIT License
